@@ -97,6 +97,7 @@ metadata:
 data:
   cloudInit: |-
     #cloud-config
+    timezone: America/New_York
     disable_root: false
     packages:
       - vim

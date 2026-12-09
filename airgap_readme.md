@@ -26,15 +26,15 @@ metadata:
   name: pure-files
 spec:
   files:
-    - path: https://install.portworx.com/$PX_CSI_VER/version?kbver=1.35.4
+    - path: https://install.portworx.com/$PX_CSI_VER/version?kbver=1.37.4
       name: versions.yaml
-    - path: https://install.portworx.com/$PX_CSI_VER?comp=pxoperator&oem=px-csi&kbver=1.35.4&ns=portworx
+    - path: https://install.portworx.com/$PX_CSI_VER?comp=pxoperator&oem=px-csi&kbver=1.37.4&ns=portworx
       name: operator.yaml
     - path: https://raw.githubusercontent.com/clemenko/px-harvester/refs/heads/main/readme.md
       name: px_harvester.md
     - path: https://raw.githubusercontent.com/clemenko/px-harvester/refs/heads/main/StorageCluster_example.yaml
     - path: https://raw.githubusercontent.com/clemenko/px-harvester/refs/heads/main/airgap_readme.md
-    - path: https://mirrors.portworx.com/packages/px-cli/latest/px-v1.4.0.linux.amd64.tar.gz
+    - path: https://mirrors.portworx.com/packages/px-cli/latest/px-v2026.11.12.linux.amd64.tar.gz
 ---
 apiVersion: content.hauler.cattle.io/v1
 kind: Charts

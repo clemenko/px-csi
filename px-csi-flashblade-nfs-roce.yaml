@@ -1,0 +1,16 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: px-fb-nfs-roce
+provisioner: pxd.portworx.com
+parameters:
+  backend: "pure_file"
+  # Example for FlashBlade without secure multi-tenancy.
+  # Adjust export rules to your security requirements.
+  pure_export_rules: "*(rw)"
+mountOptions:
+  - nfsvers=3
+  - proto=rdma # Use NFS over RDMA/RoCE instead of TCP
+reclaimPolicy: Delete
+allowVolumeExpansion: true
+volumeBindingMode: Immediate
